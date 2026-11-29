@@ -1458,5 +1458,24 @@
 "sent": false,
 "v": 2,
 "added": 1795781236
+},
+{
+"id": "g:r2qkb1r/pp1n1pp1/2pnp1b1/6Pp/3P1B1P/2N2Q2/PPP5/2KR1BNR_w_kq_-",
+"fen": "r2qkb1r/pp1n1pp1/2pnp1b1/6Pp/3P1B1P/2N2Q2/PPP5/2KR1BNR w kq - 1 12",
+"my": "w",
+"me_cp": 41,
+"no": 12,
+"opp": "Blind_mole1 – Zhigalko_Sergei",
+"date": "Lichess",
+"bc": true,
+"kind": "opening",
+"ver": true,
+"crit": "only one move keeps you better. The next best move is 0.64 worse. Losing 0.3 or more counts as a miss.",
+"answer_san": "Bd3",
+"answer_cp": 41,
+"gap": 0.64,
+"sent": false,
+"v": 2,
+"added": 1795961258
 }
 ]
