@@ -1496,5 +1496,24 @@
 "sent": false,
 "v": 2,
 "added": 1796090022
+},
+{
+"id": "g:rn1q1rk1/pb2bppp/2p1pn2/1p6/2pPP3/2N2N2/PPQ1BPPP/1RB2RK1_w_-_-",
+"fen": "rn1q1rk1/pb2bppp/2p1pn2/1p6/2pPP3/2N2N2/PPQ1BPPP/1RB2RK1 w - - 6 10",
+"my": "w",
+"me_cp": 13,
+"no": 10,
+"opp": "msb2 – yoseph2013",
+"date": "Lichess",
+"bc": true,
+"kind": "opening",
+"ver": true,
+"crit": "only one move keeps the equality. The next best move is 0.61 worse. Losing 0.3 or more counts as a miss.",
+"answer_san": "b3",
+"answer_cp": 13,
+"gap": 0.61,
+"sent": false,
+"v": 2,
+"added": 1796163142
 }
 ]
