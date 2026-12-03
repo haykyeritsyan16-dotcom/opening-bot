@@ -1515,5 +1515,24 @@
 "sent": false,
 "v": 2,
 "added": 1796163142
+},
+{
+"id": "g:r3kb1r/1p1qpppp/p1n5/3p1b2/3P1B2/3B1N2/PPP2PPP/R2QK2R_b_KQkq_-",
+"fen": "r3kb1r/1p1qpppp/p1n5/3p1b2/3P1B2/3B1N2/PPP2PPP/R2QK2R b KQkq - 1 10",
+"my": "b",
+"me_cp": 49,
+"no": 10,
+"opp": "chessrun2020 – Fins",
+"date": "Lichess",
+"bc": true,
+"kind": "opening",
+"ver": true,
+"crit": "only one move keeps you better. The next best move is 0.55 worse. Losing 0.3 or more counts as a miss.",
+"answer_san": "Nb4",
+"answer_cp": 49,
+"gap": 0.55,
+"sent": false,
+"v": 2,
+"added": 1796269129
 }
 ]
