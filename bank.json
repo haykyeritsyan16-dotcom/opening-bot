@@ -1591,5 +1591,24 @@
 "sent": false,
 "v": 2,
 "added": 1796501522
+},
+{
+"id": "g:r2qkb1r/1b1n1ppp/p2ppn2/1p6/4P3/1NN1B3/PPP1BPPP/R2Q1RK1_w_kq_-",
+"fen": "r2qkb1r/1b1n1ppp/p2ppn2/1p6/4P3/1NN1B3/PPP1BPPP/R2Q1RK1 w kq - 2 10",
+"my": "w",
+"me_cp": 21,
+"no": 10,
+"opp": "goltsev2000 – Zhigalko_Sergei",
+"date": "Lichess",
+"bc": true,
+"kind": "opening",
+"ver": true,
+"crit": "only one move keeps the equality. The next best move is 0.58 worse. Losing 0.3 or more counts as a miss.",
+"answer_san": "Qd4",
+"answer_cp": 21,
+"gap": 0.58,
+"sent": false,
+"v": 2,
+"added": 1796842289
 }
 ]
