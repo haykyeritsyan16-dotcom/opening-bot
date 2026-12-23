@@ -1667,5 +1667,24 @@
 "sent": false,
 "v": 2,
 "added": 1798046676
+},
+{
+"id": "g:r2qk2r/ppp2pb1/2n2np1/4p2p/P3P1bP/2P2NR1/1P1N1PP1/2BQKB1R_b_Kkq_-",
+"fen": "r2qk2r/ppp2pb1/2n2np1/4p2p/P3P1bP/2P2NR1/1P1N1PP1/2BQKB1R b Kkq - 0 10",
+"my": "b",
+"me_cp": 56,
+"no": 10,
+"opp": "opperwezen – RavanUghuzov_2007",
+"date": "Lichess",
+"bc": true,
+"kind": "opening",
+"ver": true,
+"crit": "only one move keeps you better. The next best move is 0.55 worse. Losing 0.3 or more counts as a miss.",
+"answer_san": "Qe7",
+"answer_cp": 56,
+"gap": 0.55,
+"sent": false,
+"v": 2,
+"added": 1798066822
 }
 ]
