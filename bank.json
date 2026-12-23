@@ -1648,5 +1648,24 @@
 "sent": false,
 "v": 2,
 "added": 1797689799
+},
+{
+"id": "g:1rbqk1nr/pp3pbp/2np2p1/2p1p3/4P3/2PPB1P1/PP2NPBP/RN1Q1RK1_b_k_-",
+"fen": "1rbqk1nr/pp3pbp/2np2p1/2p1p3/4P3/2PPB1P1/PP2NPBP/RN1Q1RK1 b k - 1 8",
+"my": "b",
+"me_cp": 12,
+"no": 8,
+"opp": "ArtemChesSRU – Zhigalko_Sergei",
+"date": "Lichess",
+"bc": true,
+"kind": "opening",
+"ver": true,
+"crit": "only one move keeps the equality. The next best move is 0.56 worse. Losing 0.3 or more counts as a miss.",
+"answer_san": "Nf6",
+"answer_cp": 12,
+"gap": 0.56,
+"sent": false,
+"v": 2,
+"added": 1798046676
 }
 ]
