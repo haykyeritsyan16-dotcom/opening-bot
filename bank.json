@@ -1686,5 +1686,24 @@
 "sent": false,
 "v": 2,
 "added": 1798066822
+},
+{
+"id": "g:2rqkb1r/1b1n1pp1/p2ppn1p/1p6/3NP1P1/2N1BP2/PPPQB2P/1K1R3R_b_k_-",
+"fen": "2rqkb1r/1b1n1pp1/p2ppn1p/1p6/3NP1P1/2N1BP2/PPPQB2P/1K1R3R b k - 7 12",
+"my": "b",
+"me_cp": 0,
+"no": 12,
+"opp": "hamidtahmasebiii – Arka50",
+"date": "Lichess",
+"bc": true,
+"kind": "opening",
+"ver": true,
+"crit": "only one move keeps the equality. The next best move is 0.58 worse. Losing 0.3 or more counts as a miss.",
+"answer_san": "b4",
+"answer_cp": 0,
+"gap": 0.58,
+"sent": false,
+"v": 2,
+"added": 1798155275
 }
 ]
