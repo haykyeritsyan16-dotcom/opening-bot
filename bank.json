@@ -1705,5 +1705,24 @@
 "sent": false,
 "v": 2,
 "added": 1798155275
+},
+{
+"id": "g:r1bqk1nr/pp1pppbp/2n3p1/8/3NP3/2N1B3/PPP2PPP/R2QKB1R_b_KQkq_-",
+"fen": "r1bqk1nr/pp1pppbp/2n3p1/8/3NP3/2N1B3/PPP2PPP/R2QKB1R b KQkq - 4 6",
+"my": "b",
+"me_cp": -29,
+"no": 6,
+"opp": "drop_stone – RebeccaHarris",
+"date": "Lichess",
+"bc": true,
+"kind": "opening",
+"ver": true,
+"crit": "only one move keeps the equality. The next best move is 0.55 worse. Losing 0.3 or more counts as a miss.",
+"answer_san": "Nf6",
+"answer_cp": -29,
+"gap": 0.55,
+"sent": false,
+"v": 2,
+"added": 1798177701
 }
 ]
