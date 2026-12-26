@@ -1724,5 +1724,43 @@
 "sent": false,
 "v": 2,
 "added": 1798177701
+},
+{
+"id": "g:rn1q1rk1/pbppppbp/1p3np1/8/2PP4/2N2NP1/PP2PPBP/R1BQ1RK1_b_-_-",
+"fen": "rn1q1rk1/pbppppbp/1p3np1/8/2PP4/2N2NP1/PP2PPBP/R1BQ1RK1 b - - 2 7",
+"my": "b",
+"me_cp": -23,
+"no": 7,
+"opp": "Fins – Izpokrova1",
+"date": "Lichess",
+"bc": true,
+"kind": "opening",
+"ver": true,
+"crit": "only one move keeps the equality. The next best move is 0.56 worse. Losing 0.3 or more counts as a miss.",
+"answer_san": "Ne4",
+"answer_cp": -23,
+"gap": 0.56,
+"sent": false,
+"v": 2,
+"added": 1798321389
+},
+{
+"id": "g:r2qk2r/pp2bppp/2n1b3/3pPp2/3P4/2N1BN2/PP3PPP/R2Q1RK1_b_kq_-",
+"fen": "r2qk2r/pp2bppp/2n1b3/3pPp2/3P4/2N1BN2/PP3PPP/R2Q1RK1 b kq - 5 11",
+"my": "b",
+"me_cp": 55,
+"no": 11,
+"opp": "VIARCANE – msb2",
+"date": "Lichess",
+"bc": true,
+"kind": "opening",
+"ver": true,
+"crit": "only one move keeps you better. The next best move is 0.55 worse. Losing 0.3 or more counts as a miss.",
+"answer_san": "g5",
+"answer_cp": 55,
+"gap": 0.55,
+"sent": false,
+"v": 2,
+"added": 1798322161
 }
 ]
